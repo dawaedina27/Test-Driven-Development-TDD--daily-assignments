@@ -1,0 +1,8 @@
+// Initialize Package
+npm init -y
+
+// install jest
+npm install --save-dev jest
+
+// run the test in the terminal
+npm test
