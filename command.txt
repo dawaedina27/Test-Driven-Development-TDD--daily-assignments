@@ -6,3 +6,16 @@ npm install --save-dev jest
 
 // run the test in the terminal
 npm test
+
+// warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+// o ensure Git handles these conversions correctly and silently in the future, run
+
+git config --global core.autocrlf true
+
+
+// To generate .gitignore file 
+1. install .gitignore generator extension
+2. type ctrl + shift + p 
+3. type Generate .gitignore File
+4. select node or javascript
+.gitignore will be generated automatically
